@@ -63,7 +63,10 @@ Use the settings form, or:
 - Consumables with remaining life (some are only visible in apps such as Eve)
 - One button per **app shortcut**
 
-HomeKit (HAP) has no vacuum category here, so the robot appears as switches and sensors. It is not a Matter vacuum tile.
+HomeKit (HAP) has no vacuum category here, so the robot appears as switches and sensors.
+
+### Matter
+On Homebridge 2.5.0 or later, the plugin also publishes supported robot vacuums as native Matter **Robotic Vacuum Cleaner** devices when Matter is enabled for the plugin's bridge. Each vacuum is published as its own Matter node with a separate pairing code. Matter exposes the run state and supports start, pause, resume and return-to-dock commands. The HomeKit services remain unchanged. Other MOVA device families are not exposed as Matter vacuums.
 
 ## Room cleaning
 Create a shortcut in the MOVAhome app (for example "Kitchen"). It appears as a button and can be used with Siri and automations. Renamed tiles keep their name.
