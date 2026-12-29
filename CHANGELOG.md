@@ -1,3 +1,6 @@
+## 0.4.2
+- Add native Matter support for MOVA robot vacuums: operational state, start, pause, resume and return to dock. Existing HomeKit services remain unchanged.
+
 # Changelog
 
 ## Unreleased
