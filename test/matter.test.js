@@ -5,19 +5,19 @@ import { createMatterVacuumAccessory, getMatterVacuumState } from '../lib/matter
 test('maps vacuum states to Matter RVC states', () => {
   assert.deepEqual(getMatterVacuumState({ cleaning: true }), {
     runMode: { currentMode: 1 },
-    operationalState: { operationalState: 1 },
+    operationalState: { operationalState: 1, operationalError: { errorStateId: 0 } },
   });
   assert.deepEqual(getMatterVacuumState({ paused: true }), {
     runMode: { currentMode: 1 },
-    operationalState: { operationalState: 2 },
+    operationalState: { operationalState: 2, operationalError: { errorStateId: 0 } },
   });
   assert.deepEqual(getMatterVacuumState({ fault: true }), {
     runMode: { currentMode: 0 },
-    operationalState: { operationalState: 3 },
+    operationalState: { operationalState: 3, operationalError: { errorStateId: 2, errorStateLabel: 'MOVA reports an operational fault' } },
   });
   assert.deepEqual(getMatterVacuumState({}), {
     runMode: { currentMode: 0 },
-    operationalState: { operationalState: 0 },
+    operationalState: { operationalState: 0, operationalError: { errorStateId: 0 } },
   });
 });
 
