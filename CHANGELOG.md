@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.1 (2026-12-29)
+- Homebridge-Zertifizierung: `supports-hap` als unterstützten Transport ergänzt. / Added the `supports-hap` transport keyword for Homebridge certification.
+
 ## 0.3.0 (2026-12-29)
 - Neue Funktionen: Wischwassermenge (`waterControl`), Teppich-Boost (`carpetBoost`) und Kindersicherung (`childLock`). / New features: water volume, carpet boost and child lock.
 - Bugfix: Sicherere Antwortauswertung bei `set_properties`. / Bugfix: safer response handling in `set_properties`.
