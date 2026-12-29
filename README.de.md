@@ -1,5 +1,7 @@
 # Homebridge MOVA
 
+[![certified-by-homebridge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/homebridge/plugins/latest/assets/badges/homebridge-mova-ultra.json&style=flat&logo=homebridge&logoColor=white&label=)](https://github.com/homebridge/plugins/wiki/Certified-by-Homebridge)
+
 **Deutsch** | [English](README.md)
 
 Erkennt MOVA-Geräte über die MOVAhome-Cloud und integriert aktuell unterstützte Saugroboter in Apple HomeKit. Die Architektur ist auf weitere MOVA-Gerätefamilien ausgelegt.
