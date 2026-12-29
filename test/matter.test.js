@@ -11,9 +11,20 @@ test('maps vacuum states to Matter RVC states', () => {
     runMode: { currentMode: 1 },
     operationalState: { operationalState: 2, operationalError: { errorStateId: 0 } },
   });
+  assert.deepEqual(getMatterVacuumState({ charging: true, docked: true }), {
+    runMode: { currentMode: 0 },
+    operationalState: { operationalState: 0x41, operationalError: { errorStateId: 0 } },
+  });
+  assert.deepEqual(getMatterVacuumState({ docked: true }), {
+    runMode: { currentMode: 0 },
+    operationalState: { operationalState: 0x42, operationalError: { errorStateId: 0 } },
+  });
   assert.deepEqual(getMatterVacuumState({ fault: true }), {
     runMode: { currentMode: 0 },
-    operationalState: { operationalState: 3, operationalError: { errorStateId: 2, errorStateLabel: 'MOVA reports an operational fault' } },
+    operationalState: {
+      operationalState: 3,
+      operationalError: { errorStateId: 2, errorStateDetails: 'MOVA reports an operational fault' },
+    },
   });
   assert.deepEqual(getMatterVacuumState({}), {
     runMode: { currentMode: 0 },
