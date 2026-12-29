@@ -1,0 +1,18 @@
+# Changelog
+
+## 0.3.0 (2026-12-29)
+- Neue Funktionen: Wischwassermenge (`waterControl`), Teppich-Boost (`carpetBoost`) und Kindersicherung (`childLock`). / New features: water volume, carpet boost and child lock.
+- Bugfix: Sicherere Antwortauswertung bei `set_properties`. / Bugfix: safer response handling in `set_properties`.
+- Tests & CI: Unit-Tests mit `node --test` und GitHub Actions Workflow hinzugefügt. / Added unit tests and GitHub Actions CI.
+
+## 0.2.0 (2026-12-29)
+- Funktionen passen sich dem Modell an, Modellübersicht in der Doku. / Features adapt to the model, model overview in the docs.
+
+## 0.1.0 (2026-12-29)
+- Erste Version / first release: MOVA V70 Ultra Complete, HomeKit switches, sensors, consumables, app shortcuts, DE/EN.
+
+## 0.4.0 (2026-12-29)
+- Umbenennung der Dokumentation in Homebridge MOVA und Ausbau zur gerätefamilien-basierten Plattform. / Reframed as Homebridge MOVA with device-family architecture.
+- MOVAhome-Geräteliste wird kategorisiert: Saugroboter, Mähroboter und weitere erkannte Familien; unbekannte Modelle werden protokolliert. / Classifies MOVAhome devices into families and logs unknown models.
+- Steuerung bleibt vorerst beim Saugroboter-Adapter; weitere Kategorien werden ausdrücklich nur erkannt, nicht als steuerbar ausgegeben. / Vacuum control remains the only implemented adapter; other families are detection-only.
+- Tests für Familienerkennung ergänzt. / Added family-detection tests.

@@ -1,0 +1,54 @@
+{
+  "name": "homebridge-mova-ultra",
+  "displayName": "Homebridge MOVA",
+  "version": "0.4.0",
+  "description": "MOVA device discovery platform with a supported robot vacuum adapter and modular device-family architecture.",
+  "author": "Francesco Ferme",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "lib",
+    "config.schema.json",
+    "README.md",
+    "README.de.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "homebridge-plugin",
+    "homebridge",
+    "homekit",
+    "mova",
+    "vacuum",
+    "mower",
+    "pool",
+    "window-cleaner",
+    "smart-home"
+  ],
+  "engines": {
+    "homebridge": "^1.8.0 || ^2.0.0-beta.0",
+    "node": "^22.12.0 || ^24.0.0 || ^26.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fezzo78/homebridge-mova-ultra.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Fezzo78/homebridge-mova-ultra/issues"
+  },
+  "homepage": "https://github.com/Fezzo78/homebridge-mova-ultra#readme",
+  "funding": {
+    "type": "paypal",
+    "url": "https://paypal.me/FrancescoFerme"
+  },
+  "scripts": {
+    "test": "node --test",
+    "verify": "node -e \"JSON.parse(require('fs').readFileSync('config.schema.json'))\" && npm test",
+    "prepublishOnly": "npm run verify"
+  },
+  "devDependencies": {
+    "@homebridge/hap-nodejs": "^2.0.0"
+  }
+}

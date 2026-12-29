@@ -1,0 +1,103 @@
+{
+  "pluginAlias": "MovaUltra",
+  "pluginType": "platform",
+  "singular": true,
+  "headerDisplay": "MOVA Saugroboter / robot vacuum. ❤️ [PayPal](https://paypal.me/FrancescoFerme)",
+  "footerDisplay": "[Anleitung (DE)](https://github.com/Fezzo78/homebridge-mova-ultra/blob/main/README.de.md) · [Documentation (EN)](https://github.com/Fezzo78/homebridge-mova-ultra#readme). Nicht mit MOVA verbunden / not affiliated with MOVA.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "title": "Name",
+        "type": "string",
+        "default": "MOVA"
+      },
+      "username": {
+        "title": "MOVAhome E-Mail / MOVAhome e-mail",
+        "type": "string"
+      },
+      "password": {
+        "title": "Passwort / Password",
+        "type": "string",
+        "x-schema-form": {
+          "type": "password"
+        }
+      },
+      "country": {
+        "title": "Region",
+        "type": "string",
+        "default": "eu",
+        "oneOf": [
+          { "title": "Europa / Europe", "enum": ["eu"] },
+          { "title": "USA", "enum": ["us"] },
+          { "title": "China", "enum": ["cn"] },
+          { "title": "Singapore", "enum": ["sg"] },
+          { "title": "Russia", "enum": ["ru"] }
+        ]
+      },
+      "language": {
+        "title": "Sprache / Language",
+        "type": "string",
+        "default": "de",
+        "oneOf": [
+          { "title": "Deutsch", "enum": ["de"] },
+          { "title": "English", "enum": ["en"] }
+        ]
+      },
+      "pollInterval": {
+        "title": "Abfrageintervall (Sekunden) / Polling interval (seconds)",
+        "type": "integer",
+        "default": 30,
+        "minimum": 15
+      },
+      "deviceId": {
+        "title": "Geräte-ID (optional, nur ein Roboter) / Device ID (optional, one robot only)",
+        "type": "string"
+      },
+      "shortcuts": {
+        "title": "Kurzbefehle aus der App als Schalter / App shortcuts as switches",
+        "type": "boolean",
+        "default": true
+      },
+      "suctionControl": {
+        "title": "Saugstufe / Suction level",
+        "type": "boolean",
+        "default": true
+      },
+      "waterControl": {
+        "title": "Wischwassermenge / Water volume",
+        "type": "boolean",
+        "default": true
+      },
+      "carpetBoost": {
+        "title": "Teppich-Boost / Carpet boost",
+        "type": "boolean",
+        "default": true
+      },
+      "childLock": {
+        "title": "Kindersicherung / Child lock",
+        "type": "boolean",
+        "default": true
+      },
+      "consumables": {
+        "title": "Verschleißteile / Consumables",
+        "type": "boolean",
+        "default": true
+      },
+      "autoEmptyButton": {
+        "title": "Taste: Staub absaugen / Button: empty dust bin",
+        "type": "boolean",
+        "default": true
+      },
+      "mopWashButton": {
+        "title": "Taste: Mopp waschen / Button: wash mop",
+        "type": "boolean",
+        "default": true
+      }
+    },
+    "required": [
+      "username",
+      "password"
+    ]
+  }
+}
