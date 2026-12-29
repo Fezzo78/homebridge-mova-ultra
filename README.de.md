@@ -63,7 +63,7 @@ In der Homebridge-Oberfläche nach `homebridge-mova-ultra` suchen (nach der Ver�
 - Verschleißteile mit Restlebensdauer (teils nur in Apps wie Eve sichtbar)
 - Ein Taster je **Kurzbefehl** aus der App
 
-Der Roboter erscheint als Schalter und Sensoren, nicht als Matter-Saugroboter-Kachel.
+Der Roboter erscheint in HomeKit weiterhin als Schalter und Sensoren.\n\n### Matter\nAb Homebridge 2.5.0 veröffentlicht das Plugin unterstützte Saugroboter zusätzlich als native Matter-Geräte vom Typ **Robotic Vacuum Cleaner**, sofern Matter für die Bridge des Plugins aktiviert ist. Jeder Roboter wird als eigener Matter-Knoten mit separatem Kopplungscode veröffentlicht. Matter zeigt den Betriebszustand an und unterstützt Starten, Pausieren, Fortsetzen und Rückkehr zur Ladestation. Die bestehenden HomeKit-Dienste bleiben unverändert. Andere MOVA-Gerätefamilien werden nicht fälschlich als Saugroboter ausgegeben.
 
 ## Raumreinigung
 Lege in der MOVAhome-App einen Kurzbefehl an (zum Beispiel „Küche“). Er erscheint als Taster und lässt sich mit Siri und Automationen nutzen. Umbenannte Kacheln behalten ihren Namen.
