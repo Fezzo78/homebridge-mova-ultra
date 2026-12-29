@@ -1,5 +1,7 @@
 # Homebridge MOVA
 
+[![certified-by-homebridge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/homebridge/plugins/latest/assets/badges/homebridge-mova-ultra.json&style=flat&logo=homebridge&logoColor=white&label=)](https://github.com/homebridge/plugins/wiki/Certified-by-Homebridge)
+
 [Deutsch](README.de.md) | **English**
 
 Discovers MOVA devices through the MOVAhome cloud and currently integrates supported robot vacuums with Apple HomeKit. The architecture is designed for additional MOVA device families.
