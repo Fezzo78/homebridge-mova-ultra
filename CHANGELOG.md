@@ -4,8 +4,8 @@
 # Changelog
 
 ## Unreleased
-- Native Matter-Unterstützung für erkannte MOVA-Saugroboter: Betriebszustand sowie Start, Pause, Fortsetzen und Rückkehr zur Station. HomeKit bleibt unverändert. / Native Matter support for detected MOVA robot vacuums: operational state, start, pause, resume and return to dock. HomeKit remains unchanged.
-
+- Matter-Betriebszustände präzisiert: Laden und angedockter Zustand werden als eigene RVC-Zustände gemeldet; Fehlerdetails verwenden das standardkonforme Feld. / Refine Matter operational states: charging and docked are reported as dedicated RVC states; fault details use the standard field.
+- Tests für Laden, angedockten Zustand und Fehlerstatus ergänzt. / Add tests for charging, docked and fault states.
 
 ## 0.4.1 (2026-12-29)
 - Homebridge-Zertifizierung: `supports-hap` als unterstützten Transport ergänzt. / Added the `supports-hap` transport keyword for Homebridge certification.
