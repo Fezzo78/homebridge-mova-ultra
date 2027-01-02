@@ -1,7 +1,13 @@
-## 0.4.2
-- Add native Matter support for MOVA robot vacuums: operational state, start, pause, resume and return to dock. Existing HomeKit services remain unchanged.
-
 # Changelog
+
+## 0.4.5
+
+- Fehlende oder null Messwerte werden nicht mehr als numerische Null interpretiert; Regressionstests ergänzt. / Missing or null readings are no longer interpreted as numeric zero; added regression tests.
+
+
+## 0.4.4
+
+- Pause „Aus“ startet den Roboter nicht mehr / Pause off no longer starts the robot
 
 ## 0.4.3 (2026-12-29)
 - Matter-Betriebszustände präzisiert: Laden und angedockter Zustand werden als eigene RVC-Zustände gemeldet; Fehlerdetails verwenden das standardkonforme Feld. / Refine Matter operational states: charging and docked are reported as dedicated RVC states; fault details use the standard field.
@@ -26,3 +32,6 @@
 - MOVAhome-Geräteliste wird kategorisiert: Saugroboter, Mähroboter und weitere erkannte Familien; unbekannte Modelle werden protokolliert. / Classifies MOVAhome devices into families and logs unknown models.
 - Steuerung bleibt vorerst beim Saugroboter-Adapter; weitere Kategorien werden ausdrücklich nur erkannt, nicht als steuerbar ausgegeben. / Vacuum control remains the only implemented adapter; other families are detection-only.
 - Tests für Familienerkennung ergänzt. / Added family-detection tests.
+
+## 0.4.2
+- Add native Matter support for MOVA robot vacuums: operational state, start, pause, resume and return to dock. Existing HomeKit services remain unchanged.

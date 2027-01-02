@@ -1,7 +1,7 @@
 {
   "name": "homebridge-mova-ultra",
   "displayName": "Homebridge MOVA",
-  "version": "0.4.3",
+  "version": "0.4.5",
   "description": "MOVA device discovery platform with a supported robot vacuum adapter and modular device-family architecture.",
   "author": "Francesco Ferme",
   "license": "MIT",
